@@ -8,4 +8,4 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - run: curl --fail --silent --show-error --location --max-time 10 https://lakshitasharma04.github.io/static-site-cicd/
+      - run: curl --fail --silent --show-error --location --max-time 10 https://lakshitasharma04.github.io/wrong-page/
